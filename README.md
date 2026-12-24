@@ -8,6 +8,6 @@ https://541h8.github.io/
 
 ## 说明
 
-- 页面文件：`index.html`（单文件，721 KB，无外部依赖，离线也能打开）
-- 线上站点由仓库 [541h8.github.io](https://github.com/541h8/541h8.github.io) 发布，GitHub Pages 自动构建
-- 更新：替换本仓库或站点仓库里的 `index.html`，推送后约 1 分钟生效
+- 页面文件保存在站点仓库 [541h8.github.io](https://github.com/541h8/541h8.github.io) 的 `index.html`
+- 线上站点由 GitHub Pages 自动构建，推送后 1～3 分钟生效
+- 本仓库作为项目说明与归档，不再保存重复的页面副本
